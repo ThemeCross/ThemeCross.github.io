@@ -35,8 +35,15 @@ h1 { font-size: clamp(2.5rem, 7vw, 4.8rem); margin-bottom: .35em; }
 h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); }
 .lead { font-size: clamp(1.08rem, 2vw, 1.3rem); color: #d8edfb; }
 .button {
-  display: inline-block; border-radius: 99px; padding: .6em 1.2em;
-  background: var(--gold); color: #182838; font-weight: 750; text-decoration: none;
+  display: inline-block; padding: 13px 22px; border-radius: 999px;
+  color: var(--deep); background: #fff; font-weight: 800; text-decoration: none;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .16);
+}
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 1.5rem; }
+.ios-button { display: inline-flex; align-items: center; gap: 9px; }
+.ios-mark {
+  display: inline-grid; place-items: center; width: 22px; height: 22px;
+  border-radius: 999px; color: #fff; background: var(--deep); font-size: 16px; line-height: 1;
 }
 .hero-icon { width: min(100%, 320px); justify-self: center; border-radius: 22%; }
 .hero-detail { color: #d8edfb; max-width: 30rem; margin-bottom: 0; }

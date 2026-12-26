@@ -3,8 +3,8 @@
   font: 112.5%/1.58 system-ui, sans-serif;
   --ink: #143f37;
   --paper: #faf7e9;
-  --mint: #ace4bc;
-  --gold: #ffce63;
+  --mint: #b5dfb6;
+  --gold: #ffbf80;
   color: var(--ink);
   background: var(--paper);
 }
@@ -30,7 +30,7 @@ h1 { font-size: clamp(2.16rem, 6.4vw, 4.65rem); line-height: 1.05; letter-spacin
 .button { display: inline-flex; gap: 1.25rem; align-items: center; margin-top: 1.75rem; background: var(--gold); color: var(--ink); font-weight: 750; padding: .76rem 1.25rem; border-radius: .85rem; text-decoration: none }
 .button:hover { background: #ffdd90 }
 .board { justify-self: center; width: min(100%, 20rem); display: grid; grid-template-columns: repeat(6,1fr); grid-template-rows: repeat(6,1fr); gap: 1.1%; aspect-ratio: 1; font-size: clamp(1.1rem, 3vw, 1.88rem) }
-.board b { display: grid; place-items: center; line-height: 1; background: var(--paper); color: var(--ink); border-radius: 14%; font-weight: 850 }
+.board b { font-family: Georgia, serif; display: grid; place-items: center; line-height: 1; background: var(--paper); color: var(--ink); border-radius: 14%; font-weight: 850 }
 .board .gold { background: var(--gold) }
 .board .mint { background: var(--mint) }
 .details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4rem; padding: 3rem 0 }

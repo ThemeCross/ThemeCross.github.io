@@ -4,7 +4,7 @@
   --ink: #143f37;
   --paper: #faf7e9;
   --mint: #b5dfb6;
-  --gold: #ffbf80;
+  --gold: #ffca60;
   color: var(--ink);
   background: var(--paper);
 }
@@ -29,7 +29,7 @@ h1 { font-size: clamp(2.16rem, 6.4vw, 4.65rem); line-height: 1.05; letter-spacin
 .lead { font-size: clamp(1.05rem, 1.9vw, 1.36rem); max-width: 24rem; line-height: 1.45 }
 .button { display: inline-flex; gap: 1.25rem; align-items: center; margin-top: 1.75rem; background: var(--gold); color: var(--ink); font-weight: 750; padding: .76rem 1.25rem; border-radius: .85rem; text-decoration: none }
 .button:hover { background: #ffdd90 }
-.board { justify-self: center; width: min(100%, 20rem); display: grid; grid-template-columns: repeat(6,1fr); grid-template-rows: repeat(6,1fr); gap: 1.1%; aspect-ratio: 1; font-size: clamp(1.1rem, 3vw, 1.88rem) }
+.board { justify-self: center; width: min(100%, 20rem); display: grid; grid-template-columns: repeat(var(--columns),1fr); grid-template-rows: repeat(6,1fr); gap: 1.1%; aspect-ratio: var(--columns) / 6; font-size: clamp(1.1rem, 3vw, 1.88rem) }
 .board b { font-family: Georgia, serif; display: grid; place-items: center; line-height: 1; background: var(--paper); color: var(--ink); border-radius: 14%; font-weight: 850 }
 .board .gold { background: var(--gold) }
 .board .mint { background: var(--mint) }
@@ -47,7 +47,7 @@ footer nav { padding: 1.45rem 0 }
   .spread { padding: 2.1rem 0; text-align: center; gap: 2.25rem }
   .lead { margin: auto }
   .button { margin-top: 1.2rem }
-  .board { width: min(62vw, 15rem); font-size: 1.35rem }
+  .board { width: min(81vw, 17rem); font-size: clamp(1rem, 5vw, 1.35rem) }
   .details { padding: 2rem 0; gap: 1.6rem }
   nav { font-size: .82rem; gap: .65rem 1rem }
   .brand { font-size: .9rem; gap: .38rem }

@@ -1,0 +1,15 @@
+{
+  "name": "Clue Column",
+  "short_name": "Clue Column",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "lang": "en-US",
+  "icons": [
+    { "src": "assets/favicon/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/favicon/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "theme_color": "#004448",
+  "background_color": "#f7faf2",
+  "display": "standalone"
+}

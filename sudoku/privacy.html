@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#082f50">
   <title>Privacy policy — Sudoku</title>
-  <meta name="description" content="How Sudoku stores your puzzles and statistics, how to delete them and what happens when you email ThemeCross.">
+  <meta name="description" content="How Sudoku stores your puzzles and statistics, how to remove saved games and how to manage support messages.">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
@@ -16,10 +16,18 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Privacy policy — Sudoku">
-  <meta property="og:description" content="How Sudoku stores your puzzles and statistics, how to delete them and what happens when you email ThemeCross.">
+  <meta property="og:description" content="How Sudoku stores your puzzles and statistics, how to remove saved games and how to manage support messages.">
   <meta property="og:url" content="https://themecross.github.io/sudoku/privacy.html">
   <meta property="og:image" content="https://themecross.github.io/sudoku/icon.png">
   <meta property="og:image:alt" content="Sudoku app icon">
+  <style>
+    main .edition { font-size: .9rem; font-weight: 600; margin-bottom: 1.15rem }
+    main .summary { border-left: .22rem solid currentColor; padding-left: 1rem; font-size: 1.08rem; font-weight: 600; margin-bottom: 1rem }
+    main nav.contents { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 1.15rem 0; padding: .5rem 0; border-block: 1px solid #536e7c42 }
+    main nav.contents a { display: inline-flex; min-height: 44px; align-items: center; font-size: .93rem; font-weight: 600; text-decoration: underline }
+    main h2 { scroll-margin-top: 1.5rem }
+    main a { overflow-wrap: anywhere }
+  </style>
 </head>
 <body>
 <header class="masthead">
@@ -34,18 +42,34 @@
 </header>
 <main class="wrap paper">
   <h1 id="privacy">Privacy policy</h1>
-  <p class="muted">Sudoku for iPhone · Version 1.0 · 26 December 2026</p>
-  <h2>On your device</h2>
-  <p>You can solve puzzles offline without sharing personal data. It has no accounts, ads, analytics or tracking. It does not send game data to the developer or to third parties.</p>
-  <p>The app stores your current puzzle, moves, notes, undo history and elapsed time on your device so you can continue playing. It records the latest grid for each level to avoid immediate repeats and saves results for your statistics.</p>
-  <h2>Retention and deletion</h2>
-  <p>A new game replaces the current game. The last grid for each level is replaced when you start another game at that level. Statistics stay in the app. To remove all local game data, delete the app from your iPhone. Offloading the app keeps its data.</p>
-  <h2>Optional support</h2>
-  <p>In Settings → Contact us, you can send a message through Formbricks. An email address is optional and lets us reply. When you tap Send, the app sends your message and any address you entered. No puzzle data is attached. The email link on this website opens your mail app. Nothing is sent automatically. If you send a message, the ThemeCross support team receives your email address and any text or files you include. We use them to respond to your request.</p>
-  <p>Support correspondence stays separate from the app. Deleting the app does not erase it. To request deletion of support correspondence or ask a privacy question, contact <a href="mailto:u4170218021@gmail.com?subject=Sudoku">support</a>.</p>
+  <p class="edition">Sudoku for iPhone · <time datetime="2026-12-26">26 December 2026</time></p>
+  <p class="summary">You can play Sudoku offline without an account. We don’t receive your moves or results. The game has no advertising, third-party analytics or tracking.</p>
+  <p>This policy covers the game and its website. Dmitrii Ershov (ThemeCross) develops the game and handles support requests.</p>
+  <nav class="contents" aria-label="Policy sections"><a href="#local">Saved games</a><a href="#support">Support</a><a href="#retention">Retention</a><a href="#delete">Delete a message</a></nav>
 
-  <h2>Support website</h2>
-  <p>These pages contain no advertising or analytics. When you visit the public site, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> logs your IP address for security. Your puzzle and statistics stay on your iPhone.</p>
+  <h2 id="local">What stays on your device</h2>
+  <p>Sudoku saves the current grid, your entries, pencil marks, undo and redo history, elapsed time and display settings so you can resume a puzzle. Starting a new puzzle replaces the current one. The game keeps the most recent grid at each difficulty to avoid an immediate repeat. It also keeps the number of puzzles solved, total time and best time at each difficulty to show your results.</p>
+  <p>Saved data stays on your device until it is replaced or you delete the app. Offloading the app keeps its data. Your device backups are separate and depend on your Apple settings. We have no copy of your game to restore or delete.</p>
+
+  <h2 id="support">When you contact us</h2>
+  <p><strong>In the game.</strong> In Settings → Contact us, you decide what to send. Only when you tap Send does the app send your message and, if you entered it, your email address. We use the address to reply. You can leave it blank. The app does not attach your saved game, activity history or a player ID.</p>
+  <p><strong>By email.</strong> A link on the <a href="support.html">support page</a> opens your mail app. If you send the email, we receive your address, subject, message and any attachments you choose to include. Please leave out passwords and private details, including those visible in screenshots.</p>
+  <p>We use what you send to investigate your issue, respond to you and handle privacy requests. We don’t sell your information, use it for advertising or combine it with activity in other apps.</p>
+
+  <h2 id="providers">Who handles your message</h2>
+  <p>The in-game form sends your message over HTTPS to <a href="https://formbricks.com/privacy-policy">Formbricks</a>, which stores it for us. Like any internet connection, this involves technical information such as an IP address. We use Gmail for email correspondence. We require services handling support data on our behalf to provide at least the same protection described here, including confidentiality and limits on use. See the <a href="https://formbricks.com/dpa">Formbricks data processing terms</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2 id="retention">How long we keep messages</h2>
+  <p>We keep support messages, any reply address, attachments and related correspondence until you request deletion. Closing a request or deleting the game does not remove these records.</p>
+  <p>After we verify a deletion request, we remove the matching records from the form inbox and our support mailbox, as applicable. <a href="https://formbricks.com/privacy-policy">Formbricks</a> says deleted form data is removed from its backups within 90 days. Copies in your own email account are yours to manage.</p>
+
+  <h2 id="delete">Access, correction and deletion</h2>
+  <p>To see, correct or delete a message, or to withdraw permission to use it, contact <a href="mailto:u4170218021@gmail.com?subject=Sudoku%20Privacy">u4170218021@gmail.com</a> or use Contact us in Settings. You can keep playing without sending anything.</p>
+  <p>Include the game name and approximate date. If you gave an email address, write from that address if possible. If you left it blank, include a short, distinctive part of your message. We may need more information to verify a match. Without enough detail we may be unable to identify the message.</p>
+
+  <h2 id="site">Visiting this website</h2>
+  <p>These pages have no advertising or analytics scripts. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> hosts the site and logs visitors’ IP addresses for security. Opening a page does not send us your puzzle or progress.</p>
+  <p>We publish changes on this page and update the date above. For privacy questions, email <a href="mailto:u4170218021@gmail.com?subject=Sudoku%20Privacy">u4170218021@gmail.com</a>.</p>
 </main>
 <footer class="footer">
   <nav class="wrap" aria-label="App information">

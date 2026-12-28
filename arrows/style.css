@@ -1,0 +1,30 @@
+:root{color-scheme:dark;font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0a2148;color:#f5faff;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(#85bef41a 1px,transparent 1.3px) 0 0/24px 24px,linear-gradient(155deg,#174981,transparent 670px);min-height:100vh}
+main,header,footer{margin:auto;max-width:970px;padding:26px clamp(20px,5vw,60px)}
+header,footer,nav,.brand{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+.brand{font-weight:750;color:white;gap:12px;text-decoration:none}
+img{border-radius:24%;width:48px;height:48px}
+a{color:#8df9df;text-underline-offset:.2em}
+a:hover{color:white}
+h1,h2,p{margin:0 0 18px}
+h1,h2{font-family:ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;line-height:1.13}
+h1{font-size:clamp(2.9rem,8vw,5.6rem);letter-spacing:-.04em}
+h2{font-size:1.5rem}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:9%;padding:28px 0 58px}
+.hero p{font-size:1.17rem}
+.kicker{font-weight:700;color:#82f3d9}
+svg{max-width:310px;width:100%;margin:auto;filter:drop-shadow(0 12px 15px #03163355);transform:rotate(4deg)}
+section,footer{border-top:1px solid #ffffff36;padding-block:32px}
+button,input,textarea{font:inherit}
+button,.action{display:inline-block;width:fit-content;border:none;border-radius:28px;background:#ffcd4a;color:#0a2148;font-weight:750;padding:12px 26px;text-decoration:none;cursor:pointer}
+.action:hover,button:hover{background:#ffdf89;color:#0a2148}
+textarea{display:block;color:#112950;background:#f5faff;border-radius:15px;width:100%;margin:12px 0 14px;padding:15px;border:none;resize:vertical}
+form,article{max-width:700px}
+article{margin:auto}
+article h1{font-size:clamp(1.7rem,5vw,3rem);overflow-wrap:anywhere}
+article h2{color:#8df9df;margin-top:30px}
+small{display:block;color:#ccdef0;margin:16px 0}
+@media(max-width:660px){.hero{grid-template-columns:1fr;gap:32px;padding:6px 0 42px}svg{width:63%;max-width:220px}header{padding-bottom:8px}article h1{font-size:1.55rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}svg{transform:none}}
